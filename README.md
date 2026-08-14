@@ -1,3 +1,82 @@
+# Company Profile Website
+
+**ITST 302 – Client-Server Technologies**  
+**Week 3 Laboratory Activity**  
+**Mini Project 02 – Company Profile Website using Laravel MVC**
+
+## Introduction
+
+### What is a Company Profile Website?
+
+A **Company Profile Website** is a website that provides information about a company, its background, services, mission, vision, and contact details. It serves as the company's online identity where visitors can learn more about the business and what it offers.
+
+### Why Businesses Need One
+
+Businesses need a company profile website to **establish an online presence**, build credibility, and make important information easily accessible to customers. A professional website also helps businesses reach more people, showcase their services, and provide customers with a convenient way to contact them.
+
+### Purpose of the Project
+
+The purpose of this project is to develop a **responsive multi-page Company Profile Website using Laravel MVC**. The project demonstrates the use of Laravel **routing, controllers, Blade templates, reusable layouts, and components** while following proper project organization and separation of concerns.
+
+## Objectives
+
+- Understand Laravel MVC architecture.
+- Create and manage Laravel routes.
+- Develop a CompanyController.
+- Build reusable Blade layouts.
+- Create multiple pages using Blade.
+- Implement reusable navigation and footer components.
+- Apply responsive web design.
+- Practice Git and GitHub version control.
+
+                 +----------------+
+                 |    Browser     |
+                 +-------+--------+
+                         |
+                         | HTTP Request
+                         v
+                 +----------------+
+                 |     Route      |
+                 |   routes/      |
+                 |    web.php     |
+                 +-------+--------+
+                         |
+                         v
+              +---------------------+
+              |  CompanyController  |
+              |     Controller      |
+              +----------+----------+
+                         |
+                         v
+              +---------------------+
+              |    Blade View       |
+              | resources/views/    |
+              +----------+----------+
+                         |
+                         | HTML Response
+                         v
+                 +----------------+
+                 |    Browser     |
+                 +----------------+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
