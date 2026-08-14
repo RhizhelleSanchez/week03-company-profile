@@ -60,6 +60,22 @@ The purpose of this project is to develop a **responsive multi-page Company Prof
                  +----------------+
 
 
+## 5. Laravel Routing
+
+### What is Routing?
+
+Routing in Laravel is the process of defining which URL should respond to a specific user request. It connects a URL to a controller method that handles the request and returns the appropriate Blade view.
+
+In this project, Laravel routing is used to connect the Home, About, Services, and Contact pages to the corresponding methods in the `CompanyController`.
+
+### Named Routes
+
+Named routes allow routes to have a specific name that can be used when creating links in the application.
+
+For example:
+
+```php
+->name('home')
 
 
 
