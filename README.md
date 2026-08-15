@@ -223,7 +223,7 @@ The following diagram illustrates how a request moves through the Laravel applic
 
 ### Architecture Diagram Screenshot
 
-![Laravel Architecture Diagram](documentation/laravel-architecture.png)
+![alt text](Screenshots/laravel-architecture.png)
 
 **Figure 1. Laravel MVC request flow from the browser to the Blade view and back to the browser.**
 
